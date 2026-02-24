@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEEZA Cloud Stack — Service Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       STICKY NAVIGATION
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">MCS</span>
+        <span class="logo-text">MEEZA Cloud Stack</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#compute" class="nav-link">Compute</a>
+        <a href="#storage" class="nav-link">Storage</a>
+        <a href="#networking" class="nav-link">Network</a>
+        <a href="#security" class="nav-link">Security</a>
+        <a href="#databases" class="nav-link">Databases</a>
+        <a href="#containers" class="nav-link">Containers</a>
+        <a href="#ai" class="nav-link">AI &amp; Analytics</a>
+
+        <!-- Mega Menu Trigger -->
+        <div class="mega-menu-wrapper">
+          <button class="nav-link mega-trigger" aria-haspopup="true">
+            All Services <span class="chevron">&#8964;</span>
+          </button>
+          <div class="mega-menu" role="menu">
+            <div class="mega-col">
+              <h4>Compute &amp; Containers</h4>
+              <a href="#compute">Elastic Cloud Server (ECS)</a>
+              <a href="#compute">Bare Metal Server (BMS)</a>
+              <a href="#compute">Auto Scaling</a>
+              <a href="#compute">FunctionGraph</a>
+              <a href="#containers">Cloud Container Engine (CCE)</a>
+              <a href="#containers">Cloud Container Instance (CCI)</a>
+            </div>
+            <div class="mega-col">
+              <h4>Storage &amp; Backup</h4>
+              <a href="#storage">Object Storage Service (OBS)</a>
+              <a href="#storage">Elastic Volume Service (EVS)</a>
+              <a href="#storage">Scalable File Service (SFS)</a>
+              <a href="#storage">Cloud Backup &amp; Recovery (CBR)</a>
+            </div>
+            <div class="mega-col">
+              <h4>Networking</h4>
+              <a href="#networking">Virtual Private Cloud (VPC)</a>
+              <a href="#networking">Elastic Load Balance (ELB)</a>
+              <a href="#networking">Direct Connect</a>
+              <a href="#networking">VPN Gateway</a>
+              <a href="#networking">Enterprise Router</a>
+            </div>
+            <div class="mega-col">
+              <h4>Databases &amp; AI</h4>
+              <a href="#databases">GaussDB</a>
+              <a href="#databases">TaurusDB</a>
+              <a href="#databases">GeminiDB</a>
+              <a href="#ai">ModelArts</a>
+              <a href="#ai">DataArts Studio</a>
+              <a href="#ai">MapReduce Service</a>
+            </div>
+            <div class="mega-col">
+              <h4>Security &amp; Governance</h4>
+              <a href="#security">Web Application Firewall (WAF)</a>
+              <a href="#security">Anti-DDoS Service</a>
+              <a href="#security">Host Security Service (HSS)</a>
+              <a href="#security">SecMaster</a>
+              <a href="#management">Identity &amp; Access Mgmt (IAM)</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-outline">Contact Sales</a>
+        <a href="#home" class="btn-primary">Get Started</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">Enterprise Hybrid Cloud</div>
+      <h1 class="hero-title">
+        MEEZA Cloud Stack:<br />
+        <span class="gradient-text">Your Unified Hybrid<br />Cloud Experience</span>
+      </h1>
+      <p class="hero-sub">
+        A full-stack, on-premises cloud platform delivering the complete power of
+        Huawei Cloud services inside your data center — with enterprise-grade
+        security, AI-native capabilities, and seamless public cloud integration.
+      </p>
+      <div class="hero-cta">
+        <a href="#compute" class="btn-primary btn-lg">Explore Services</a>
+        <a href="#contact" class="btn-ghost btn-lg">Request a Demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Cloud Services</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">99.99%</span><span class="stat-label">Availability SLA</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5ms</span><span class="stat-label">Ultra-Low Latency</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Countries Deployed</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="orbit-center">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="38" stroke="#FF0000" stroke-width="2" opacity="0.6"/>
+          <path d="M20 40 Q40 20 60 40 Q40 60 20 40Z" fill="#FF0000" opacity="0.8"/>
+          <circle cx="40" cy="40" r="8" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="orbit-dot dot-1"></div>
+      <div class="orbit-dot dot-2"></div>
+      <div class="orbit-dot dot-3"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CATEGORY OVERVIEW STRIP
+  ============================================================ -->
+  <section class="category-strip">
+    <div class="container">
+      <div class="strip-grid">
+        <a href="#compute" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <span>Compute</span>
+        </a>
+        <a href="#storage" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <span>Storage</span>
+        </a>
+        <a href="#networking" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <span>Networking</span>
+        </a>
+        <a href="#security" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span>Security</span>
+        </a>
+        <a href="#databases" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12v0"/></svg>
+          </div>
+          <span>Databases</span>
+        </a>
+        <a href="#containers" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <span>Containers</span>
+        </a>
+        <a href="#ai" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.46 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.46 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+          </div>
+          <span>AI &amp; Analytics</span>
+        </a>
+        <a href="#management" class="strip-item">
+          <div class="strip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <span>Management</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COMPUTE SECTION
+  ============================================================ -->
+  <section class="service-section" id="compute">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Compute</div>
+        <h2 class="section-title">Elastic &amp; Powerful Compute</h2>
+        <p class="section-desc">Scale from single VMs to bare metal clusters and serverless functions — all on-premises with public cloud consistency.</p>
+      </div>
+      <div class="cards-grid" id="computeGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STORAGE SECTION
+  ============================================================ -->
+  <section class="service-section alt-bg" id="storage">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Storage</div>
+        <h2 class="section-title">Enterprise-Grade Storage</h2>
+        <p class="section-desc">Infinitely scalable object storage, high-performance block volumes, and fully managed file systems — built for mission-critical workloads.</p>
+      </div>
+      <div class="cards-grid" id="storageGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NETWORKING SECTION
+  ============================================================ -->
+  <section class="service-section" id="networking">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Networking</div>
+        <h2 class="section-title">Intelligent Cloud Networking</h2>
+        <p class="section-desc">Build isolated, high-performance virtual networks with advanced routing, load balancing, and secure connectivity to on-premises infrastructure.</p>
+      </div>
+      <div class="cards-grid" id="networkingGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECURITY SECTION
+  ============================================================ -->
+  <section class="service-section alt-bg" id="security">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Security &amp; Compliance</div>
+        <h2 class="section-title">Zero-Trust Security Framework</h2>
+        <p class="section-desc">Comprehensive, multi-layered security services protecting your cloud workloads from threats at every level of the stack.</p>
+      </div>
+      <div class="cards-grid" id="securityGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DATABASES SECTION
+  ============================================================ -->
+  <section class="service-section" id="databases">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Databases</div>
+        <h2 class="section-title">Cloud-Native Database Services</h2>
+        <p class="section-desc">Relational, NoSQL, distributed, and in-memory databases — fully managed, highly available, and tuned for enterprise performance.</p>
+      </div>
+      <div class="cards-grid" id="databasesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTAINERS SECTION
+  ============================================================ -->
+  <section class="service-section alt-bg" id="containers">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Containers &amp; Serverless</div>
+        <h2 class="section-title">Cloud-Native Application Platform</h2>
+        <p class="section-desc">Deploy, manage, and scale containerized applications with enterprise Kubernetes, serverless containers, and comprehensive DevOps tooling.</p>
+      </div>
+      <div class="cards-grid" id="containersGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AI & ANALYTICS SECTION
+  ============================================================ -->
+  <section class="service-section" id="ai">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">AI &amp; Analytics</div>
+        <h2 class="section-title">AI-Native Intelligence Platform</h2>
+        <p class="section-desc">From large language models and ML pipelines to big data analytics and real-time streaming — accelerate your AI transformation on-premises.</p>
+      </div>
+      <div class="cards-grid" id="aiGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MANAGEMENT SECTION
+  ============================================================ -->
+  <section class="service-section alt-bg" id="management">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Management &amp; Governance</div>
+        <h2 class="section-title">Unified Operations &amp; Governance</h2>
+        <p class="section-desc">Centralized identity management, observability, compliance automation, and cost optimization across your entire hybrid cloud estate.</p>
+      </div>
+      <div class="cards-grid" id="managementGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA BANNER
+  ============================================================ -->
+  <section class="cta-banner" id="contact">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Ready to Transform Your Enterprise Cloud?</h2>
+          <p>Talk to our cloud architects and discover how MEEZA Cloud Stack can accelerate your digital transformation journey.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary btn-lg">Contact Sales</a>
+          <a href="#" class="btn-outline-light btn-lg">View Documentation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">MCS</span>
+            <span class="logo-text">MEEZA Cloud Stack</span>
+          </div>
+          <p>An on-premises, full-stack hybrid cloud platform delivering enterprise-grade cloud services with the consistency and power of Huawei Cloud.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">X</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#compute">Compute</a>
+          <a href="#storage">Storage</a>
+          <a href="#networking">Networking</a>
+          <a href="#security">Security</a>
+          <a href="#databases">Databases</a>
+          <a href="#containers">Containers</a>
+          <a href="#ai">AI &amp; Analytics</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Documentation</a>
+          <a href="#">Architecture Center</a>
+          <a href="#">White Papers</a>
+          <a href="#">Case Studies</a>
+          <a href="#">Release Notes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Contact Sales</a>
+          <a href="#">Technical Support</a>
+          <a href="#">Service Health</a>
+          <a href="#">Community Forum</a>
+          <a href="#">Training &amp; Certification</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Huawei Cloud</a>
+          <a href="#">Trust Center</a>
+          <a href="#">Compliance</a>
+          <a href="#">Partners</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Huawei Cloud Computing Technologies Co., Ltd. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SERVICE DETAIL MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <div class="modal-icon-wrap" id="modalIcon"></div>
+        <div>
+          <div class="modal-category" id="modalCategory"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-grid">
+        <div class="modal-section">
+          <h3>Key Features</h3>
+          <ul id="modalFeatures"></ul>
+        </div>
+        <div class="modal-section">
+          <h3>Typical Use Cases</h3>
+          <ul id="modalUseCases"></ul>
+        </div>
+      </div>
+
+      <div class="modal-specs" id="modalSpecsWrap">
+        <h3>Technical Specifications</h3>
+        <div class="specs-grid" id="modalSpecs"></div>
+      </div>
+
+      <div class="modal-metrics" id="modalMetricsWrap">
+        <h3>Performance Metrics</h3>
+        <div class="metrics-row" id="modalMetrics"></div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" class="btn-primary">Request a Demo</a>
+        <a href="#" class="btn-outline">View Documentation</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
